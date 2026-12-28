@@ -168,8 +168,8 @@
 		D9917BE4237C46960078B6A4 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
 		D9917BED237C8E9F0078B6A4 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Localizable.strings; sourceTree = "<group>"; };
 		D9917BF0237C8F710078B6A4 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
-		D9A1B5AC2A658E950091C7B9 /* ShotsWorkoutManager.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = ShotsWorkoutManager.xcodeproj; path = ../../../../SWIFT/LIBRARIES/ShotsWorkoutManager/ShotsWorkoutManager/ShotsWorkoutManager.xcodeproj; sourceTree = "<group>"; };
-		D9A1B5B22A658EB10091C7B9 /* SwiftUtils.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = SwiftUtils.xcodeproj; path = ../../../../SWIFT/LIBRARIES/SwiftUtils/SwiftUtils.xcodeproj; sourceTree = "<group>"; };
+		D9A1B5AC2A658E950091C7B9 /* ShotsWorkoutManager.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = ShotsWorkoutManager.xcodeproj; path = ../../libraries/shots-workout-manager/ShotsWorkoutManager/ShotsWorkoutManager.xcodeproj; sourceTree = "<group>"; };
+		D9A1B5B22A658EB10091C7B9 /* SwiftUtils.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = SwiftUtils.xcodeproj; path = ../../libraries/swift-utils/SwiftUtils.xcodeproj; sourceTree = "<group>"; };
 		D9C2FAA723A04015000284D1 /* TabBarViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarViewController.swift; sourceTree = "<group>"; };
 		D9C57BCD2A6588A100DEB164 /* Passwords.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Passwords.plist; sourceTree = "<group>"; };
 		D9C7BE3C2A6817530034A2D0 /* mock_motion_data.csv */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = mock_motion_data.csv; sourceTree = "<group>"; };
